@@ -1,8 +1,10 @@
 // ==UserScript==
 // @name         Subtitles for LL (Prime Video) 動作修正
 // @namespace    subtitles-for-ll-fix
-// @version      2.0.0
+// @version      2.0.1
 // @description  Chrome拡張「Subtitles for Language Learning (Prime Video)」2.1.0 の不具合を回避する（「動画が読み込まれるのを待っています...」で止まる／広告中も字幕が進んでタイミングがずれる）
+// @name:en      Subtitles for LL (Prime Video) Fix
+// @description:en  Works around bugs in the Chrome extension "Subtitles for Language Learning (Prime Video)" 2.1.0: stuck at "Waiting for video to be loaded...", and subtitles drifting after ads
 // @author       macgyverisms
 // @license      MIT
 // @homepageURL  https://ameblo.jp/macgyverisms/entry-12980577398.html

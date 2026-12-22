@@ -13,8 +13,27 @@ Tampermonkey などのユーザースクリプト管理拡張機能で使う。
 詳しい説明と，拡張機能本体を直す方法は，解説記事を参照。
 https://ameblo.jp/macgyverisms/entry-12980577398.html
 
+English guide: https://anki-master.neocities.org/subtitles-for-ll-fix
+
 この拡張機能の作者とは関係のない，非公式の修正である。
 
 ## ライセンス
 
 MIT
+
+---
+
+# English
+
+A user script that works around bugs in the Chrome extension [Subtitles for Language Learning (Prime Video)](https://chromewebstore.google.com/detail/subtitles-for-language-le/hlofmmmlhfelbfhcpapoackkglljfcnb) 2.1.0, without modifying the extension. Use it with Tampermonkey or another user script manager.
+
+It fixes:
+
+- The subtitle panel stays at "Waiting for video to be loaded..."
+- Subtitles keep moving during ads and are out of sync by the length of the ad afterwards
+
+Install: [Greasy Fork](https://greasyfork.org/en/scripts/612422)
+
+To also fix OpenSubtitles downloads ("Downloading..."), the saved subtitle timing and search error messages, you need to patch the extension itself. See the full English guide: https://anki-master.neocities.org/subtitles-for-ll-fix
+
+This is an unofficial fix, not affiliated with the extension's author. License: MIT
